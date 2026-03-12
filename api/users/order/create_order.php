@@ -14,7 +14,7 @@ if(
     $delivery_address = cleanme($_POST['delivery_address']);
     $status = isset($_POST['status']) ? cleanme($_POST['status']) : "completed";
 
-    // Validate user id
+    // Validate user id.
     if(input_is_invalid($users_id)){
         respondBadRequest("User ID is required.");
         exit;
